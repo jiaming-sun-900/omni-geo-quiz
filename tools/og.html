@@ -1,0 +1,35 @@
+<!doctype html>
+<!-- Link preview card (public/og.png, 1200x630). Render: sh tools/render-og.sh -->
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&display=swap" rel="stylesheet">
+<style>
+:root{--ivory:#f0eee6;--ink:#1f1e1d}
+*{box-sizing:border-box;margin:0}
+body{width:1200px;height:630px;background:var(--ivory);color:var(--ink);font-family:"Newsreader",serif;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:30px;overflow:hidden}
+h1{font-size:128px;font-weight:600;font-variation-settings:"opsz" 72;line-height:1;letter-spacing:-.015em;white-space:nowrap}
+svg{display:block;overflow:visible}
+</style></head><body>
+<h1>Omni Geo Quiz</h1>
+<svg width="320" height="300" viewBox="-160 -150 320 300">
+  <defs><clipPath id="c"><circle r="122"/></clipPath></defs>
+  <!-- hard shadow -->
+  <circle r="122" cx="12" cy="12" fill="#1f1e1d"/>
+  <!-- sea -->
+  <circle r="122" fill="#4aa8e8"/>
+  <g clip-path="url(#c)" fill="#6cc46a" stroke="#1f1e1d" stroke-width="6" stroke-linejoin="round">
+    <!-- the Americas, abstract -->
+    <path d="M-92 -96 C -60 -118 -20 -104 -30 -78 C -38 -58 -64 -60 -62 -36 C -60 -18 -40 -12 -44 8 C -48 26 -70 22 -84 4 C -104 -20 -124 -60 -92 -96 Z"/>
+    <path d="M-40 26 C -18 20 2 36 -4 58 C -10 84 -26 104 -34 136 L -60 136 C -58 104 -70 80 -64 56 C -60 40 -54 30 -40 26 Z"/>
+    <!-- Europe / Africa -->
+    <path d="M34 -104 C 58 -116 92 -104 88 -82 C 84 -66 60 -70 56 -54 C 52 -40 70 -36 92 -30 C 120 -22 126 8 108 34 C 92 58 88 88 66 104 C 50 116 40 96 44 76 C 48 54 30 40 26 14 C 22 -12 40 -22 30 -40 C 20 -60 14 -94 34 -104 Z"/>
+  </g>
+  <!-- cartoon shine -->
+  <path d="M-72 -70 A 98 98 0 0 1 -18 -100" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".85"/>
+  <circle r="122" fill="none" stroke="#1f1e1d" stroke-width="6"/>
+  <!-- little stars -->
+  <g fill="#f5b400" stroke="#1f1e1d" stroke-width="4" stroke-linejoin="round">
+    <path transform="translate(-150,-70) scale(1.1)" d="M0 -14 L4 -4 L14 0 L4 4 L0 14 L-4 4 L-14 0 L-4 -4 Z"/>
+    <path transform="translate(150,60) scale(0.85)" d="M0 -14 L4 -4 L14 0 L4 4 L0 14 L-4 4 L-14 0 L-4 -4 Z"/>
+  </g>
+</svg>
+</body></html>
